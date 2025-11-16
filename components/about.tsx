@@ -2,13 +2,8 @@ interface AboutProps {
   data: {
     bio: string
     email: string
-    phone: string
+    location: string
     social: Array<{
-      name: string
-      url: string
-      className: string
-    }>
-    profiles?: Array<{
       name: string
       url: string
       className: string
@@ -30,7 +25,7 @@ export default function About({ data }: AboutProps) {
           <div className="font-mono text-xs md:text-sm leading-relaxed space-y-4">
             <p className="text-foreground">
               <span className="text-accent">{">> "}</span>
-              {data.bio}
+              <span dangerouslySetInnerHTML={{ __html: data.bio }} />
             </p>
           </div>
 
@@ -46,11 +41,11 @@ export default function About({ data }: AboutProps) {
                 </a>
               </div>
               <div>
-                <span className="text-accent">phone:</span> <span className="text-muted-foreground">{data.phone}</span>
+                <span className="text-accent">location:</span> <span className="text-muted-foreground">{data.location}</span>
               </div>
             </div>
 
-            <div className="mt-6 flex flex-wrap gap-4">
+            <div className="mt-6 flex flex-wrap justify-between gap-4">
               {data.social?.map((social) => (
                 <a
                   key={social.name}
@@ -60,17 +55,6 @@ export default function About({ data }: AboutProps) {
                   className="font-mono text-xs text-accent hover:text-foreground transition-colors border border-border px-3 py-1 hover:bg-accent/10"
                 >
                   [{social.name}]
-                </a>
-              ))}
-              {data.profiles?.map((profile) => (
-                <a
-                  key={profile.name}
-                  href={profile.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-mono text-xs text-accent hover:text-foreground transition-colors border border-border px-3 py-1 hover:bg-accent/10"
-                >
-                  [{profile.name}]
                 </a>
               ))}
             </div>

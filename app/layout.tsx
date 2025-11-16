@@ -10,24 +10,11 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "Sri Harsha V A - Portfolio",
-  description: "Fullstack Developer Portfolio with ASCII Art Theme",
+  title: "Vid Kersic - Website",
+  description: "Personal website of Vid Kersic",
   generator: "v0.app",
   icons: {
-    icon: [
-      {
-        url: "/icon-light-32x32.png",
-        media: "(prefers-color-scheme: light)",
-      },
-      {
-        url: "/icon-dark-32x32.png",
-        media: "(prefers-color-scheme: dark)",
-      },
-      {
-        url: "/icon.svg",
-        type: "image/svg+xml",
-      },
-    ],
+    icon: "/favicon-32x32.png",
     apple: "/apple-icon.png",
   },
 }

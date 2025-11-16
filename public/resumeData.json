@@ -1,53 +1,49 @@
 {
   "main": {
     "name": "Vid Kersic",
-    "occupation": "Full-Stack Developer & AI Enthusiast",
+    "occupation": "random tech guy",
     "description": "",
-    "image": "profilepic.jpg",
-    "bio": "My name is Vid. I'm a 24-year-old full-stack developer with a passion for building innovative web applications. I specialize in TypeScript, Python, and Rust, working with cutting-edge frameworks like Next.js, SvelteKit, and FastAPI. Currently pursuing my Master's in Computer Science at MIT. I'm also the lead developer at CyberForge Labs and an active contributor to open-source projects.",
-    "contactmessage": "Let's build something amazing together!",
-    "email": "vid.kersic@cyberforge.dev",
-    "phone": "+1 (555) 123-4567",
+    "image": "profile_picture.jpeg",
+    "bio": "My name is Vid. I am a technology-driven builder with a deep curiosity for how thoughtful engineering can meaningfully improve the world around us. I work at the crossroads of research, development, and entrepreneurship, turning complex ideas into practical systems. My core interests revolve around decentralized technologies, particularly within the <a href=\"https://ethereum.org\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent hover:underline\">Ethereum</a> ecosystem, artificial intelligence with a focus on model inference verifiability, and the evolving landscape of digital identity. I am currently pursuing my PhD at the <a href=\"https://www.um.si/en/home-page/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent hover:underline\">University of Maribor</a>, leading <a href=\"https://lutralabs.io\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent hover:underline\">Lutra Labs</a> as its founder and CEO, and contributing to open-source projects across the <a href=\"https://ethereum.org\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent hover:underline\">Ethereum</a> space.",
+    "contactmessage": "Let's connect and talk how we can help each other!",
+    "email": "vid.kersic@yahoo.com",
+    "location": "earth",
     "address": {
-      "street": "77 Massachusetts Ave",
-      "city": "Cambridge",
-      "state": "Massachusetts",
-      "zip": "02139"
+      "city": "Maribor",
+      "state": "Slovenia"
     },
-    "website": "",
+    "website": "https://kersic.eth.limo",
     "resumedownload": "",
     "social": [
       {
-        "name": "youtube",
-        "url": "https://www.youtube.com/@vidcodes",
-        "className": "fa fa-youtube"
-      },
-      {
-        "name": "linkedin",
-        "url": "https://www.linkedin.com/in/vidkersic",
-        "className": "fa fa-linkedin"
-      },
-      {
         "name": "github",
-        "url": "https://github.com/vidkersic",
+        "url": "https://github.com/Vid201",
         "className": "fa fa-github"
       },
       {
         "name": "twitter",
-        "url": "https://x.com/vid_codes",
+        "url": "https://x.com/vidkersic",
         "className": "fa fa-twitter"
-      }
-    ],
-    "profiles": [
-      {
-        "name": "vscode-publisher",
-        "url": "https://marketplace.visualstudio.com/publishers/VidKersic",
-        "className": "fa fa-box"
       },
       {
-        "name": "npm-profile",
-        "url": "https://www.npmjs.com/~vid_kersic",
-        "className": "fa fa-npm"
+        "name": "linkedin",
+        "url": "https://www.linkedin.com/in/vid-kersic",
+        "className": "fa fa-linkedin"
+      },
+      {
+        "name": "scholar",
+        "url": "https://scholar.google.com/citations?user=dsqlvNYAAAAJ&hl=en",
+        "className": "fa fa-google-scholar"
+      },
+      {
+        "name":"farcaster",
+        "url": "https://farcaster.xyz/kersic.eth",
+        "className": "fa fa-bridge"
+      },
+      {
+        "name":"bluesky",
+        "url": "https://bsky.app/profile/kersic.bsky.social",
+        "className": "fa fa-bluesky" 
       }
     ]
   },
@@ -86,36 +82,34 @@
     ],
     "skills": [
       {
-        "name": "TypeScript",
-        "level": "95%"
+        "name": "Blockchain"
       },
       {
-        "name": "Next.js & React",
-        "level": "90%"
+        "name": "Artificial Intelligence"
       },
       {
-        "name": "Python & FastAPI",
-        "level": "85%"
+        "name": "Digital Identity"
       },
       {
-        "name": "Rust",
-        "level": "80%"
+        "name": "Cryptography"
       },
       {
-        "name": "PostgreSQL & Redis",
-        "level": "88%"
+        "name": "Research & Development"
       },
       {
-        "name": "Docker & Kubernetes",
-        "level": "82%"
+        "name": "Project Management"
       },
       {
-        "name": "Machine Learning",
-        "level": "75%"
+        "name": "Rust"
       },
       {
-        "name": "GraphQL",
-        "level": "87%"
+        "name": "Linux & Bash"
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "Solidity"
       }
     ]
   },

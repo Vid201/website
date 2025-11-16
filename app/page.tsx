@@ -45,9 +45,9 @@ export default function Page() {
       <Hero data={data.main} />
       <About data={data.main} />
       <Experience data={data.resume} />
+      <Education data={data.resume} />
       <Projects data={data.portfolio} />
       <Skills data={data.resume} />
-      <Education data={data.resume} />
       <Contact data={data.main} />
       <Footer />
     </main>

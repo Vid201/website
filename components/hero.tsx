@@ -1,3 +1,5 @@
+import Image from "next/image"
+
 interface HeroProps {
   data: {
     name: string
@@ -9,17 +11,28 @@ export default function Hero({ data }: HeroProps) {
   return (
     <section className="container mx-auto px-4 py-16 md:py-24 relative scan-line">
       <div className="flex flex-col items-center justify-center gap-8">
-        <div className="font-mono leading-tight">
-          <pre className="text-[10px] sm:text-xs md:text-sm lg:text-base neon-text">
-            {`
- █████╗ ██╗     ███████╗██╗  ██╗    ██████╗ ██╗██╗   ██╗███████╗██████╗  █████╗ 
-██╔══██╗██║     ██╔════╝╚██╗██╔╝    ██╔══██╗██║██║   ██║██╔════╝██╔══██╗██╔══██╗
-███████║██║     █████╗   ╚███╔╝     ██████╔╝██║██║   ██║█████╗  ██████╔╝███████║
-██╔══██║██║     ██╔══╝   ██╔██╗     ██╔══██╗██║╚██╗ ██╔╝██╔══╝  ██╔══██╗██╔══██║
-██║  ██║███████╗███████╗██╔╝ ██╗    ██║  ██║██║ ╚████╔╝ ███████╗██║  ██║██║  ██║
-╚═╝  ╚═╝╚══════╝╚══════╝╚═╝  ╚═╝    ╚═╝  ╚═╝╚═╝  ╚═══╝  ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
+        <div className="flex flex-col md:flex-row items-center justify-center gap-8">
+          <div className="flex-shrink-0">
+            <Image
+              src="/profile_picture.jpeg"
+              alt={data.name}
+              width={200}
+              height={200}
+              className="rounded-full object-cover border-2 border-accent/50 shadow-lg"
+            />
+          </div>
+          <div className="font-mono leading-tight">
+            <pre className="text-[10px] sm:text-xs md:text-sm lg:text-base neon-text">
+              {`
+██╗   ██╗██╗██████╗     ██╗  ██╗███████╗██████╗ ███████╗██╗ ██████╗
+██║   ██║██║██╔══██╗    ██║ ██╔╝██╔════╝██╔══██╗██╔════╝██║██╔════╝
+██║   ██║██║██║  ██║    █████╔╝ █████╗  ██████╔╝███████╗██║██║     
+╚██╗ ██╔╝██║██║  ██║    ██╔═██╗ ██╔══╝  ██╔══██╗╚════██║██║██║     
+ ╚████╔╝ ██║██████╔╝    ██║  ██╗███████╗██║  ██║███████║██║╚██████╗
+  ╚═══╝  ╚═╝╚═════╝     ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚══════╝╚═╝ ╚═════╝
 `}
-          </pre>
+            </pre>
+          </div>
         </div>
 
         <div className="text-center space-y-4">
