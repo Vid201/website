@@ -26,15 +26,39 @@ export default function Education({ data }: EducationProps) {
               className="border-2 border-border bg-card p-6 md:p-8 hover:border-accent transition-colors duration-300"
             >
               <div className="font-mono text-xs md:text-sm space-y-2">
-                <pre className="text-accent m-0">┌─ INSTITUTION ────────────────┐</pre>
+                <div className="text-accent m-0 flex items-center">
+                  <span>┌─</span>
+                  <span>INSTITUTION</span>
+                  <span className="flex-1 border-t border-accent mx-1"></span>
+                  <span>┐</span>
+                </div>
                 <div className="text-foreground font-bold pl-2">{edu.school}</div>
-                <pre className="text-accent m-0">├─ DEGREE ────────────────────┤</pre>
+                <div className="text-accent m-0 flex items-center">
+                  <span>├─</span>
+                  <span>DEGREE</span>
+                  <span className="flex-1 border-t border-accent mx-1"></span>
+                  <span>┤</span>
+                </div>
                 <div className="text-foreground pl-2">{edu.degree}</div>
-                <pre className="text-accent m-0">├─ THESIS'S THEME ────────────┤</pre>
+                <div className="text-accent m-0 flex items-center">
+                  <span>├─</span>
+                  <span>THESIS'S THEME</span>
+                  <span className="flex-1 border-t border-accent mx-1"></span>
+                  <span>┤</span>
+                </div>
                 <div className="text-foreground pl-2">{edu.description}</div>
-                <pre className="text-accent m-0">├─ GRADUATION ────────────────┤</pre>
+                <div className="text-accent m-0 flex items-center">
+                  <span>├─</span>
+                  <span>GRADUATION</span>
+                  <span className="flex-1 border-t border-accent mx-1"></span>
+                  <span>┤</span>
+                </div>
                 <div className="text-muted-foreground pl-2">{edu.graduated}</div>
-                <pre className="text-accent m-0">└──────────────────────────────┘</pre>
+                <div className="text-accent m-0 flex items-center">
+                  <span>└</span>
+                  <span className="flex-1 border-t border-accent"></span>
+                  <span>┘</span>
+                </div>
               </div>
             </div>
           ))}
