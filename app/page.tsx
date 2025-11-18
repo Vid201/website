@@ -9,6 +9,7 @@ import Skills from "@/components/skills"
 import Education from "@/components/education"
 import Contact from "@/components/contact"
 import Footer from "@/components/footer"
+import StructuredData from "@/components/structured-data"
 
 interface ResumeData {
   main: any
@@ -42,6 +43,7 @@ export default function Page() {
 
   return (
     <main className="min-h-screen bg-background">
+      <StructuredData data={data.main} />
       <Hero data={data.main} />
       <About data={data.main} />
       <Projects data={data.portfolio} />

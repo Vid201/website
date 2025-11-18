@@ -44,12 +44,87 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f40$
 ;
 ;
 const metadata = {
-    title: "Vid Kersic - Website",
-    description: "Personal website of Vid Kersic",
-    generator: "v0.app",
+    metadataBase: new URL("https://kersic.xyz"),
+    title: {
+        default: "Vid Kersic - website",
+        template: "%s | Vid Kersic"
+    },
+    description: "Technology-driven builder specializing in blockchain, Web3, cryptography, and machine learning. PhD researcher at University of Maribor, CEO & Founder of Lutra Labs, and Ethereum Protocol Fellow. Working on decentralized technologies, ZKML, and digital identity.",
+    keywords: [
+        "Vid Kersic",
+        "blockchain developer",
+        "Ethereum",
+        "Web3",
+        "cryptography",
+        "machine learning",
+        "ZKML",
+        "zero-knowledge machine learning",
+        "account abstraction",
+        "ERC-4337",
+        "Lutra Labs",
+        "University of Maribor",
+        "PhD researcher",
+        "blockchain infrastructure",
+        "decentralized identity",
+        "self-sovereign identity",
+        "Rust developer",
+        "Silius",
+        "Masca"
+    ],
+    authors: [
+        {
+            name: "Vid Kersic"
+        }
+    ],
+    creator: "Vid Kersic",
+    publisher: "Vid Kersic",
+    formatDetection: {
+        email: false,
+        address: false,
+        telephone: false
+    },
+    openGraph: {
+        type: "website",
+        locale: "en_US",
+        url: "https://kersic.xyz",
+        siteName: "Vid Kersic",
+        title: "Vid Kersic - website",
+        description: "Technology-driven builder specializing in blockchain, Web3, cryptography, and machine learning. PhD researcher, CEO of Lutra Labs, and Ethereum Protocol Fellow.",
+        images: [
+            {
+                url: "/profile_picture.jpeg",
+                width: 1200,
+                height: 630,
+                alt: "Vid Kersic"
+            }
+        ]
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: "Vid Kersic - website",
+        description: "Technology-driven builder specializing in blockchain, Web3, cryptography, and machine learning.",
+        images: [
+            "/profile_picture.jpeg"
+        ],
+        creator: "@vidkersic"
+    },
+    robots: {
+        index: true,
+        follow: true,
+        googleBot: {
+            index: true,
+            follow: true,
+            "max-video-preview": -1,
+            "max-image-preview": "large",
+            "max-snippet": -1
+        }
+    },
     icons: {
         icon: "/favicon-32x32.png",
         apple: "/apple-icon.png"
+    },
+    alternates: {
+        canonical: "https://kersic.xyz"
     }
 };
 function RootLayout({ children }) {
@@ -61,18 +136,18 @@ function RootLayout({ children }) {
                 children,
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$0_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f40$vercel$2b$analytics$40$1$2e$5$2e$0_next$40$16$2e$0$2e$0_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f40$vercel$2f$analytics$2f$dist$2f$next$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Analytics"], {}, void 0, false, {
                     fileName: "[project]/app/layout.tsx",
-                    lineNumber: 31,
+                    lineNumber: 103,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/app/layout.tsx",
-            lineNumber: 29,
+            lineNumber: 101,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/app/layout.tsx",
-        lineNumber: 28,
+        lineNumber: 100,
         columnNumber: 5
     }, this);
 }
