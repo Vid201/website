@@ -4,7 +4,6 @@ interface ProjectsProps {
       title: string
       about: string
       url: string
-      image?: string
     }>
   }
 }

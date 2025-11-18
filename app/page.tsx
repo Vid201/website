@@ -44,9 +44,9 @@ export default function Page() {
     <main className="min-h-screen bg-background">
       <Hero data={data.main} />
       <About data={data.main} />
+      <Projects data={data.portfolio} />
       <Experience data={data.resume} />
       <Education data={data.resume} />
-      <Projects data={data.portfolio} />
       <Skills data={data.resume} />
       <Contact data={data.main} />
       <Footer />

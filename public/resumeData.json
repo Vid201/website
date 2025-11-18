@@ -133,52 +133,34 @@
   "portfolio": {
     "projects": [
       {
-        "title": "NeuroChat AI",
-        "about": "An advanced AI chatbot platform powered by GPT-4 and custom fine-tuned models. Features real-time streaming, context awareness, and multi-language support for enterprise-grade conversations.",
-        "image": "/byte.png",
-        "url": "https://neurochat.ai"
+        "title": "LutraID",
+        "about": "A compliant platform for digital identity for businesses under the European Union Digital Identity Wallet (EUDIW) framework.",
+        "url": "https://id.lutralabs.io"
       },
       {
-        "title": "CloudSync Pro",
-        "about": "A real-time collaboration suite that syncs documents, code, and designs across teams. Built with WebSockets, operational transformation algorithms, and distributed systems architecture.",
-        "image": "/akshaya.png",
-        "url": "https://cloudsync.pro"
+        "title": "Silius",
+        "about": "Efficient and modular ERC-4337 account abstraction bundler in Rust.",
+        "url": "https://github.com/silius-rs"
       },
       {
-        "title": "CodeForge IDE",
-        "about": "A browser-based IDE with live collaboration, AI-powered code completion, and integrated deployment pipelines. Supports 20+ programming languages with extensible plugin system.",
-        "image": "/devdump.png",
-        "url": "https://codeforge.dev"
+        "title": "MLProofs",
+        "about": "Platform and framework for zero-knowledge machine learning (ZKML) aiming to standardize the benchmarking processes.",
+        "url": "https://mlproofs.org"
       },
       {
-        "title": "FinanceFlow",
-        "about": "A comprehensive financial management platform for startups and freelancers. Features automated invoicing, expense tracking, tax calculations, and real-time analytics dashboards.",
-        "image": "/furnace.png",
-        "url": "https://financeflow.app"
+        "title": "zk-OPML",
+        "about": "A novel hybrid approach for validating machine learning (ML) inferences based on the optimistic (OPML) and zero-knowledge machine learning (ZKML) paradigms.",
+        "url": "https://github.com/Vid201/zkopML"
       },
       {
-        "title": "SmartCommit VS Code Extension",
-        "about": "An intelligent Git assistant that analyzes code changes and generates contextual commit messages using Claude AI. Includes automatic branch naming and PR description generation.",
-        "image": "/leegit.png",
-        "url": "https://marketplace.visualstudio.com/items?itemName=VidKersic.smartcommit"
+        "title": "Masca",
+        "about": "Masca is a MetaMask Snap for decentralized identity that turns your crypto wallet into a self-sovereign identity wallet for decentralized identifiers (DIDs) and verifiable credentials (VCs).",
+        "url": "https://masca.io/"
       },
       {
-        "title": "APIGuardian",
-        "about": "A security-focused API gateway with built-in rate limiting, authentication, request validation, and real-time threat detection. Protects microservices with zero-trust architecture.",
-        "image": "/byte.png",
-        "url": "https://apiguardian.io"
-      }
-    ]
-  },
-  "testimonials": {
-    "testimonials": [
-      {
-        "text": "Vid's technical expertise and problem-solving abilities are outstanding. They transformed our entire infrastructure and reduced costs by 40%.",
-        "user": "Sarah Chen, CTO at TechVentures"
-      },
-      {
-        "text": "Working with Vid was a game-changer for our team. Their code quality and architectural decisions set new standards for our organization.",
-        "user": "Marcus Johnson, Engineering Manager"
+        "title": "Awesome Ethereum Rust",
+        "about": "A curated list of awesome open-source projects in the Rust Ethereum ecosystem.",
+        "url": "https://github.com/Vid201/awesome-ethereum-rust"
       }
     ]
   }
