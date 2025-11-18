@@ -36,14 +36,14 @@
         "className": "fa fa-google-scholar"
       },
       {
-        "name":"farcaster",
+        "name": "farcaster",
         "url": "https://farcaster.xyz/kersic.eth",
         "className": "fa fa-bridge"
       },
       {
-        "name":"bluesky",
+        "name": "bluesky",
         "url": "https://bsky.app/profile/kersic.bsky.social",
-        "className": "fa fa-bluesky" 
+        "className": "fa fa-bluesky"
       }
     ]
   },
@@ -51,16 +51,22 @@
     "skillmessage": "My Technical Arsenal",
     "education": [
       {
-        "school": "Massachusetts Institute of Technology",
-        "degree": "Master's in Computer Science",
-        "graduated": "May 2025",
-        "description": "Specializing in Distributed Systems and Machine Learning"
+        "school": "University of Maribor",
+        "degree": "PhD in Computer Science",
+        "graduated": "TBD (expected September 2026)",
+        "description": "Verifiable AI and ML inference"
       },
       {
-        "school": "Stanford University",
+        "school": "University of Maribor",
+        "degree": "Master's in Computer Science",
+        "graduated": "September 2023",
+        "description": "Graph neural networks"
+      },
+      {
+        "school": "University of Maribor",
         "degree": "Bachelor's in Computer Science",
-        "graduated": "June 2022",
-        "description": "Graduated Summa Cum Laude with Honors in AI Research"
+        "graduated": "September 2020",
+        "description": "Graph node embeddings"
       }
     ],
     "work": [

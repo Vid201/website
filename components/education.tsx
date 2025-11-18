@@ -30,6 +30,8 @@ export default function Education({ data }: EducationProps) {
                 <div className="text-foreground font-bold pl-2">{edu.school}</div>
                 <div className="text-accent">├─ DEGREE ────────────────────────┤</div>
                 <div className="text-foreground pl-2">{edu.degree}</div>
+                <div className="text-accent">├─ THESIS'S THEME ────────────────┤</div>
+                <div className="text-foreground pl-2">{edu.description}</div>
                 <div className="text-accent">├─ GRADUATION ────────────────────┤</div>
                 <div className="text-muted-foreground pl-2">{edu.graduated}</div>
                 <div className="text-accent">└──────────────────────────────────┘</div>

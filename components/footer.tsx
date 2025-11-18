@@ -6,20 +6,20 @@ export default function Footer() {
           <div className="hidden sm:block">
             <pre className="text-sm inline-block">
               {`╔═════════════════════════════════════════════════╗
-║  "Any sufficiently advanced technology is       ║
-║   indistinguishable from magic."                ║
-║   ~ Arthur C. Clarke                            ║
+  "Any sufficiently advanced technology is       
+   indistinguishable from magic."                
+   ~ Arthur C. Clarke                            
 ╚═════════════════════════════════════════════════╝`}
             </pre>
           </div>
           <div className="sm:hidden">
             <pre className="text-xs inline-block">
               {`╔════════════════════════════╗
-║    "Any sufficiently       ║
-║     advanced technology    ║
-║     is indistinguishable   ║
-║     from magic."           ║
-║     ~ Arthur C. Clarke     ║
+    "Any sufficiently       
+     advanced technology    
+     is indistinguishable   
+     from magic."           
+     ~ Arthur C. Clarke     
 ╚════════════════════════════╝`}
             </pre>
           </div>
