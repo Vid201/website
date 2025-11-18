@@ -22,7 +22,7 @@ export default function Hero({ data }: HeroProps) {
             />
           </div>
           <div className="font-mono leading-tight">
-            <pre className="text-[10px] sm:text-xs md:text-sm lg:text-base neon-text">
+            <pre className="text-[8px] sm:text-[10px] md:text-xs lg:text-sm neon-text">
               {`
 ██╗   ██╗██╗██████╗     ██╗  ██╗███████╗██████╗ ███████╗██╗ ██████╗
 ██║   ██║██║██╔══██╗    ██║ ██╔╝██╔════╝██╔══██╗██╔════╝██║██╔════╝

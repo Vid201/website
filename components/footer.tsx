@@ -24,7 +24,10 @@ export default function Footer() {
             </pre>
           </div>
           <p className="text-muted-foreground text-xs mt-4">
-            © {new Date().getFullYear()} Vid Kersic. All rights reserved. • built with &lt;3
+            © {new Date().getFullYear()} Vid Kersic. All rights reserved.
+          </p>
+          <p className="text-muted-foreground text-xs mt-1">
+            built with &lt;3
           </p>
         </div>
       </div>

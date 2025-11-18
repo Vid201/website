@@ -14,9 +14,9 @@ export default function Projects({ data }: ProjectsProps) {
     <section className="container mx-auto px-4 py-12" id="projects">
       <div className="max-w-5xl mx-auto">
         <div className="font-mono text-accent mb-6 flex flex-col items-center">
-          <pre className="text-xs md:text-sm">╔════════════════════════════════════════════════╗</pre>
+          <pre className="text-xs md:text-sm">╔═════════════════════════════════════════════╗</pre>
           <pre className="text-xs md:text-sm font-bold">║ PROJECTS ║</pre>
-          <pre className="text-xs md:text-sm">╚════════════════════════════════════════════════╝</pre>
+          <pre className="text-xs md:text-sm">╚═════════════════════════════════════════════╝</pre>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

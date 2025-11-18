@@ -41,7 +41,7 @@ function Hero({ data }) {
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$0_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "font-mono leading-tight",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$0_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("pre", {
-                                    className: "text-[10px] sm:text-xs md:text-sm lg:text-base neon-text",
+                                    className: "text-[8px] sm:text-[10px] md:text-xs lg:text-sm neon-text",
                                     children: `
 ██╗   ██╗██╗██████╗     ██╗  ██╗███████╗██████╗ ███████╗██╗ ██████╗
 ██║   ██║██║██╔══██╗    ██║ ██╔╝██╔════╝██╔══██╗██╔════╝██║██╔════╝
@@ -175,7 +175,7 @@ function About({ data }) {
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$0_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("pre", {
                             className: "text-xs md:text-sm",
-                            children: "╔════════════════════════════════════════════════╗"
+                            children: "╔═════════════════════════════════════════════╗"
                         }, void 0, false, {
                             fileName: "[project]/components/about.tsx",
                             lineNumber: 19,
@@ -191,7 +191,7 @@ function About({ data }) {
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$0_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("pre", {
                             className: "text-xs md:text-sm",
-                            children: "╚════════════════════════════════════════════════╝"
+                            children: "╚═════════════════════════════════════════════╝"
                         }, void 0, false, {
                             fileName: "[project]/components/about.tsx",
                             lineNumber: 21,
@@ -376,7 +376,7 @@ function Experience({ data }) {
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$0_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("pre", {
                             className: "text-xs md:text-sm",
-                            children: "╔════════════════════════════════════════════════╗"
+                            children: "╔═════════════════════════════════════════════╗"
                         }, void 0, false, {
                             fileName: "[project]/components/experience.tsx",
                             lineNumber: 16,
@@ -392,7 +392,7 @@ function Experience({ data }) {
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$0_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("pre", {
                             className: "text-xs md:text-sm",
-                            children: "╚════════════════════════════════════════════════╝"
+                            children: "╚═════════════════════════════════════════════╝"
                         }, void 0, false, {
                             fileName: "[project]/components/experience.tsx",
                             lineNumber: 18,
@@ -514,7 +514,7 @@ function Projects({ data }) {
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$0_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("pre", {
                             className: "text-xs md:text-sm",
-                            children: "╔════════════════════════════════════════════════╗"
+                            children: "╔═════════════════════════════════════════════╗"
                         }, void 0, false, {
                             fileName: "[project]/components/projects.tsx",
                             lineNumber: 17,
@@ -530,7 +530,7 @@ function Projects({ data }) {
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$0_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("pre", {
                             className: "text-xs md:text-sm",
-                            children: "╚════════════════════════════════════════════════╝"
+                            children: "╚═════════════════════════════════════════════╝"
                         }, void 0, false, {
                             fileName: "[project]/components/projects.tsx",
                             lineNumber: 19,
@@ -654,7 +654,7 @@ function Skills({ data }) {
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$0_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("pre", {
                             className: "text-xs md:text-sm",
-                            children: "╔════════════════════════════════════════════════╗"
+                            children: "╔═════════════════════════════════════════════╗"
                         }, void 0, false, {
                             fileName: "[project]/components/skills.tsx",
                             lineNumber: 15,
@@ -670,7 +670,7 @@ function Skills({ data }) {
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$0_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("pre", {
                             className: "text-xs md:text-sm",
-                            children: "╚════════════════════════════════════════════════╝"
+                            children: "╚═════════════════════════════════════════════╝"
                         }, void 0, false, {
                             fileName: "[project]/components/skills.tsx",
                             lineNumber: 17,
@@ -768,7 +768,7 @@ function Education({ data }) {
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$0_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("pre", {
                             className: "text-xs md:text-sm",
-                            children: "╔════════════════════════════════════════════════╗"
+                            children: "╔═════════════════════════════════════════════╗"
                         }, void 0, false, {
                             fileName: "[project]/components/education.tsx",
                             lineNumber: 17,
@@ -784,7 +784,7 @@ function Education({ data }) {
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$0_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("pre", {
                             className: "text-xs md:text-sm",
-                            children: "╚════════════════════════════════════════════════╝"
+                            children: "╚═════════════════════════════════════════════╝"
                         }, void 0, false, {
                             fileName: "[project]/components/education.tsx",
                             lineNumber: 19,
@@ -915,7 +915,7 @@ function Contact({ data }) {
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$0_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("pre", {
                             className: "text-xs md:text-sm",
-                            children: "╔════════════════════════════════════════════════╗"
+                            children: "╔═════════════════════════════════════════════╗"
                         }, void 0, false, {
                             fileName: "[project]/components/contact.tsx",
                             lineNumber: 17,
@@ -931,7 +931,7 @@ function Contact({ data }) {
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$0_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("pre", {
                             className: "text-xs md:text-sm",
-                            children: "╚════════════════════════════════════════════════╝"
+                            children: "╚═════════════════════════════════════════════╝"
                         }, void 0, false, {
                             fileName: "[project]/components/contact.tsx",
                             lineNumber: 19,
@@ -1094,11 +1094,19 @@ function Footer() {
                         children: [
                             "© ",
                             new Date().getFullYear(),
-                            " Vid Kersic. All rights reserved. • built with <3"
+                            " Vid Kersic. All rights reserved."
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/footer.tsx",
                         lineNumber: 26,
+                        columnNumber: 11
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$0_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                        className: "text-muted-foreground text-xs mt-1",
+                        children: "built with <3"
+                    }, void 0, false, {
+                        fileName: "[project]/components/footer.tsx",
+                        lineNumber: 29,
                         columnNumber: 11
                     }, this)
                 ]

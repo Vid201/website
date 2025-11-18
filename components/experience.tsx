@@ -13,9 +13,9 @@ export default function Experience({ data }: ExperienceProps) {
     <section className="container mx-auto px-4 py-12" id="experience">
       <div className="max-w-4xl mx-auto">
         <div className="font-mono text-accent mb-6 flex flex-col items-center">
-          <pre className="text-xs md:text-sm">╔════════════════════════════════════════════════╗</pre>
+          <pre className="text-xs md:text-sm">╔═════════════════════════════════════════════╗</pre>
           <pre className="text-xs md:text-sm font-bold">║ EXPERIENCE ║</pre>
-          <pre className="text-xs md:text-sm">╚════════════════════════════════════════════════╝</pre>
+          <pre className="text-xs md:text-sm">╚═════════════════════════════════════════════╝</pre>
         </div>
 
         <div className="space-y-4">
