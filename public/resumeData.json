@@ -71,19 +71,24 @@
     ],
     "work": [
       {
-        "company": "CyberForge Labs",
-        "title": "Lead Full-Stack Developer",
-        "years": "Jun 2023 - Present"
+        "company": "Lutra Labs",
+        "title": "CEO & Founder",
+        "years": "October 2024 - Present"
       },
       {
-        "company": "QuantumScale Inc.",
-        "title": "Senior Backend Engineer",
-        "years": "Jan 2022 - May 2023"
+        "company": "Ethereum Foundation",
+        "title": "Ethereum Protocol Fellow",
+        "years": "October 2022 - February 2023"
       },
       {
-        "company": "OpenSource Foundation",
-        "title": "Core Contributor",
-        "years": "Mar 2021 - Present"
+        "company": "Stanford University",
+        "title": "Summer Research Intern",
+        "years": "June 2021 - September 2021"
+      },
+      {
+        "company": "Blockchain Lab:UM",
+        "title": "Researcher & Project Manager",
+        "years": "November 2018 - Present"
       }
     ],
     "skills": [

@@ -26,15 +26,15 @@ export default function Education({ data }: EducationProps) {
               className="border-2 border-border bg-card p-6 md:p-8 hover:border-accent transition-colors duration-300"
             >
               <div className="font-mono text-xs md:text-sm space-y-2">
-                <div className="text-accent">┌─ INSTITUTION ────────────────────┐</div>
+                <pre className="text-accent m-0">┌─ INSTITUTION ────────────────┐</pre>
                 <div className="text-foreground font-bold pl-2">{edu.school}</div>
-                <div className="text-accent">├─ DEGREE ────────────────────────┤</div>
+                <pre className="text-accent m-0">├─ DEGREE ────────────────────┤</pre>
                 <div className="text-foreground pl-2">{edu.degree}</div>
-                <div className="text-accent">├─ THESIS'S THEME ────────────────┤</div>
+                <pre className="text-accent m-0">├─ THESIS'S THEME ────────────┤</pre>
                 <div className="text-foreground pl-2">{edu.description}</div>
-                <div className="text-accent">├─ GRADUATION ────────────────────┤</div>
+                <pre className="text-accent m-0">├─ GRADUATION ────────────────┤</pre>
                 <div className="text-muted-foreground pl-2">{edu.graduated}</div>
-                <div className="text-accent">└──────────────────────────────────┘</div>
+                <pre className="text-accent m-0">└──────────────────────────────┘</pre>
               </div>
             </div>
           ))}
