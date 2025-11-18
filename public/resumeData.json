@@ -73,22 +73,28 @@
       {
         "company": "Lutra Labs",
         "title": "CEO & Founder",
-        "years": "October 2024 - Present"
+        "years": "October 2024 - Present",
+        "description": "A deep tech R&D studio specializing in blockchain, Web3, cryptography, and machine learning.",
+        "url": "https://lutralabs.io/"
       },
       {
         "company": "Ethereum Foundation",
         "title": "Ethereum Protocol Fellow",
-        "years": "October 2022 - February 2023"
+        "years": "October 2022 - February 2023",
+        "description": "Developed an <a href=\"https://github.com/silius-rs\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent underline\">ERC-4337 account abstraction bundler in Rust</a> and contributed to several other core Ethereum projects."
       },
       {
         "company": "Stanford University",
         "title": "Summer Research Intern",
-        "years": "June 2021 - September 2021"
+        "years": "June 2021 - September 2021",
+        "description": "Researched random neighborhood sampling in heterogeneous graphs for graph neural networks in the lab of Prof. Jure Leskovec."
       },
       {
         "company": "Blockchain Lab:UM",
         "title": "Researcher & Project Manager",
-        "years": "November 2018 - Present"
+        "years": "November 2018 - Present",
+        "description": "Blockchain research, focused on infrastructure, smart contracts, and decentralized identity. Managed several internal and EU-funded projects.",
+        "url": "https://blockchain-lab.um.si/"
       }
     ],
     "skills": [

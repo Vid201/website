@@ -4,6 +4,8 @@ interface ExperienceProps {
       company: string
       title: string
       years: string
+      description?: string
+      url?: string
     }>
   }
 }
@@ -27,8 +29,19 @@ export default function Experience({ data }: ExperienceProps) {
               <div className="font-mono text-xs md:text-sm p-4 md:p-6">
                 <div className="flex items-start justify-between gap-4 flex-wrap">
                   <div className="flex-1">
-                    <div className="text-accent mb-1">╔═══ {job.company}</div>
+                    <div className="text-accent mb-1">
+                      ╔═══ {job.url ? (
+                        <a href={job.url} target="_blank" rel="noopener noreferrer" className="text-accent underline">
+                          {job.company}
+                        </a>
+                      ) : (
+                        job.company
+                      )}
+                    </div>
                     <div className="text-foreground font-semibold pl-4">║ {job.title}</div>
+                    {job.description && (
+                      <div className="text-foreground pl-4 mt-1" dangerouslySetInnerHTML={{ __html: `║ ${job.description}` }} />
+                    )}
                     <div className="text-muted-foreground pl-4 mt-1">╚═══ {job.years}</div>
                   </div>
                 </div>
