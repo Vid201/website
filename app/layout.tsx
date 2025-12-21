@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: "%s | Vid Kersic",
   },
   description:
-    "Technology-driven builder specializing in blockchain, Web3, cryptography, and machine learning. PhD researcher at University of Maribor, CEO & Founder of Lutra Labs, and Ethereum Protocol Fellow. Working on decentralized technologies, ZKML, and digital identity.",
+    "Tech builder in blockchain, Web3, and ML. PhD researcher at University of Maribor, CEO & Founder of Lutra Labs, Ethereum Fellow. Focused on decentralized tech, ZKML, and digital identity.",
   keywords: [
     "Vid Kersic",
     "blockchain developer",

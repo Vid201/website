@@ -18,7 +18,9 @@ export default function Hero({ data }: HeroProps) {
               alt={data.name}
               width={200}
               height={200}
-              className="rounded-full object-cover border-2 border-accent/50 shadow-lg"
+              sizes="(max-width: 768px) 150px, 200px"
+              priority
+              className="rounded-full object-cover border-2 border-accent/50 shadow-lg w-[150px] h-[150px] md:w-[200px] md:h-[200px]"
             />
           </div>
           <div className="font-mono leading-tight">
