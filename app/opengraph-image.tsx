@@ -2,7 +2,7 @@ import { readFile } from "fs/promises"
 import { join } from "path"
 import { ImageResponse } from "next/og"
 
-export const alt = "Vid Kersic — CEO & Founder at Lutra Labs, PhD Candidate"
+export const alt = "Vid Kersic — CEO & Founder at Lutra Labs"
 export const size = { width: 1200, height: 630 }
 export const contentType = "image/png"
 
@@ -35,7 +35,7 @@ export default async function OpengraphImage() {
           <div style={{ display: "flex", width: 72, height: 6, background: "#e8a94e", borderRadius: 3, marginBottom: 32 }} />
           <div style={{ display: "flex", fontSize: 72, fontWeight: 700, letterSpacing: "-0.02em" }}>Vid Kersic</div>
           <div style={{ display: "flex", fontSize: 29, color: "#e8a94e", marginTop: 20 }}>
-            CEO & Founder at Lutra Labs · PhD Candidate
+            CEO & Founder at Lutra Labs
           </div>
           <div style={{ display: "flex", fontSize: 23, color: "#a39c8e", marginTop: 26 }}>
             Verifiable AI · Decentralized systems · Digital identity

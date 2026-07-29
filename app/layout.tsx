@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: "%s | Vid Kersic",
   },
   description:
-    "Researcher and builder working on verifiable AI, decentralized systems, and digital identity. CEO & Founder of Lutra Labs, PhD candidate at University of Maribor, Ethereum Protocol Fellow alumnus.",
+    "Researcher and builder working on verifiable AI, decentralized systems, and digital identity. CEO & Founder of Lutra Labs, Ethereum Protocol Fellow alumnus.",
   keywords: [
     "Vid Kersic",
     "Lutra Labs",
@@ -64,13 +64,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://kersic.xyz",
     siteName: "Vid Kersic",
-    title: "Vid Kersic — CEO & Founder at Lutra Labs, PhD Candidate",
+    title: "Vid Kersic — CEO & Founder at Lutra Labs",
     description:
-      "Researcher and builder working on verifiable AI, decentralized systems, and digital identity. CEO & Founder of Lutra Labs, PhD candidate at University of Maribor.",
+      "Researcher and builder working on verifiable AI, decentralized systems, and digital identity. CEO & Founder of Lutra Labs.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vid Kersic — CEO & Founder at Lutra Labs, PhD Candidate",
+    title: "Vid Kersic — CEO & Founder at Lutra Labs",
     description:
       "Researcher and builder working on verifiable AI, decentralized systems, and digital identity.",
     creator: "@vidkersic",

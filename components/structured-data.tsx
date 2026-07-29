@@ -5,7 +5,7 @@ export default function StructuredData() {
     "@context": "https://schema.org",
     "@type": "Person",
     name: profile.name,
-    jobTitle: "CEO & Founder at Lutra Labs, PhD Candidate at University of Maribor",
+    jobTitle: "CEO & Founder at Lutra Labs",
     email: profile.email,
     url: profile.website,
     image: `${profile.website}${profile.image}`,
