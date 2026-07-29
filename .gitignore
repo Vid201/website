@@ -3,3 +3,12 @@ node_modules
 
 # Deployment
 .next
+
+# Build cache
+*.tsbuildinfo
+
+# Environment
+.env*
+
+# Local OG snapshot
+og.png

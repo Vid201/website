@@ -1,26 +1,41 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { JetBrains_Mono } from "next/font/google"
+import { Geist, Geist_Mono } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
+import { ThemeProvider } from "@/components/theme-provider"
 import "./globals.css"
 
-const jetbrainsMono = JetBrains_Mono({
+const geistSans = Geist({
   subsets: ["latin"],
-  variable: "--font-mono",
+  variable: "--font-geist-sans",
+})
+
+const geistMono = Geist_Mono({
+  subsets: ["latin"],
+  variable: "--font-geist-mono",
 })
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kersic.xyz"),
   title: {
-    default: "Vid Kersic - website",
+    default: "Vid Kersic — CEO & Founder at Lutra Labs",
     template: "%s | Vid Kersic",
   },
   description:
-    "Tech builder in blockchain, Web3, and ML. PhD researcher at University of Maribor, CEO & Founder of Lutra Labs, Ethereum Fellow. Focused on decentralized tech, ZKML, and digital identity.",
+    "Researcher and builder working on verifiable AI, decentralized systems, and digital identity. CEO & Founder of Lutra Labs, PhD candidate at University of Maribor, Ethereum Protocol Fellow alumnus.",
   keywords: [
     "Vid Kersic",
-    "blockchain developer",
+    "Lutra Labs",
+    "LutraID",
+    "verifiable AI",
+    "decentralized systems",
+    "digital identity",
+    "decentralized identity",
+    "self-sovereign identity",
+    "eIDAS 2.0",
+    "EUDIW",
     "Ethereum",
+    "blockchain developer",
     "Web3",
     "cryptography",
     "machine learning",
@@ -28,12 +43,10 @@ export const metadata: Metadata = {
     "zero-knowledge machine learning",
     "account abstraction",
     "ERC-4337",
-    "Lutra Labs",
     "University of Maribor",
     "PhD researcher",
+    "Ethereum Protocol Fellow",
     "blockchain infrastructure",
-    "decentralized identity",
-    "self-sovereign identity",
     "Rust developer",
     "Silius",
     "Masca",
@@ -51,24 +64,15 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://kersic.xyz",
     siteName: "Vid Kersic",
-    title: "Vid Kersic - website",
+    title: "Vid Kersic — CEO & Founder at Lutra Labs, PhD Candidate",
     description:
-      "Technology-driven builder specializing in blockchain, Web3, cryptography, and machine learning. PhD researcher, CEO of Lutra Labs, and Ethereum Protocol Fellow.",
-    images: [
-      {
-        url: "/profile_picture.jpeg",
-        width: 1200,
-        height: 630,
-        alt: "Vid Kersic",
-      },
-    ],
+      "Researcher and builder working on verifiable AI, decentralized systems, and digital identity. CEO & Founder of Lutra Labs, PhD candidate at University of Maribor.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vid Kersic - website",
+    title: "Vid Kersic — CEO & Founder at Lutra Labs, PhD Candidate",
     description:
-      "Technology-driven builder specializing in blockchain, Web3, cryptography, and machine learning.",
-    images: ["/profile_picture.jpeg"],
+      "Researcher and builder working on verifiable AI, decentralized systems, and digital identity.",
     creator: "@vidkersic",
   },
   robots: {
@@ -82,10 +86,6 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  icons: {
-    icon: "/favicon-32x32.png",
-    apple: "/apple-icon.png",
-  },
   alternates: {
     canonical: "https://kersic.xyz",
   },
@@ -97,9 +97,11 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
-      <body className={`${jetbrainsMono.className} antialiased`}>
-        {children}
+    <html lang="en" suppressHydrationWarning>
+      <body className={`${geistSans.variable} ${geistMono.variable} font-sans antialiased`}>
+        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false} disableTransitionOnChange>
+          {children}
+        </ThemeProvider>
         <Analytics />
       </body>
     </html>

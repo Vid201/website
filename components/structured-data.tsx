@@ -1,36 +1,20 @@
-interface StructuredDataProps {
-  data: {
-    name: string
-    occupation: string
-    email: string
-    website: string
-    image: string
-    address: {
-      city: string
-      state: string
-    }
-    social: Array<{
-      name: string
-      url: string
-    }>
-  }
-}
+import { profile } from "@/lib/data"
 
-export default function StructuredData({ data }: StructuredDataProps) {
+export default function StructuredData() {
   const personSchema = {
     "@context": "https://schema.org",
     "@type": "Person",
-    name: data.name,
-    jobTitle: data.occupation,
-    email: data.email,
-    url: data.website,
-    image: `${data.website}/${data.image}`,
+    name: profile.name,
+    jobTitle: "CEO & Founder at Lutra Labs, PhD Candidate at University of Maribor",
+    email: profile.email,
+    url: profile.website,
+    image: `${profile.website}${profile.image}`,
     address: {
       "@type": "PostalAddress",
-      addressLocality: data.address.city,
-      addressRegion: data.address.state,
+      addressLocality: profile.address.city,
+      addressRegion: profile.address.state,
     },
-    sameAs: data.social.map((s) => s.url),
+    sameAs: profile.socials.filter((s) => !s.url.startsWith("mailto:")).map((s) => s.url),
     knowsAbout: [
       "Blockchain",
       "Ethereum",
@@ -63,4 +47,3 @@ export default function StructuredData({ data }: StructuredDataProps) {
     />
   )
 }
-
