@@ -86,6 +86,16 @@ export const work: WorkEntry[] = [
     ],
   },
   {
+    company: "University of Maribor",
+    companyUrl: "https://www.um.si/en/home-page/",
+    title: "Teaching Assistant",
+    years: "jan 2023 —",
+    location: [{ text: "Maribor, Slovenia" }],
+    description: [
+      { text: "Teaching lab sessions in the courses Development of Information Solutions and Services and Databases & Decentralized Systems." },
+    ],
+  },
+  {
     company: "Ethereum Foundation",
     companyUrl: "https://ethereum.foundation/",
     title: "Ethereum Protocol Fellow",
