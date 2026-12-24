@@ -142,24 +142,22 @@ export const projects: Project[] = [
     paperUrl: "https://link.springer.com/article/10.1007/s44443-026-00573-1",
   },
   {
+    title: "Masca",
+    about: "MetaMask Snap that turns your crypto wallet into a self-sovereign identity wallet for Decentralized Identifiers (DIDs) and Verifiable Credentials (VCs).",
+    url: "https://masca.io/",
+  },
+]
+
+export const pastProjects: Project[] = [
+  {
     title: "Silius",
     about: "Efficient and modular ERC-4337 account abstraction bundler in Rust.",
     url: "https://github.com/silius-rs",
   },
   {
-    title: "Masca",
-    about: "MetaMask Snap that turns your crypto wallet into a self-sovereign identity wallet for Decentralized Identifiers (DIDs) and Verifiable Credentials (VCs).",
-    url: "https://masca.io/",
-  },
-  {
     title: "Awesome Ethereum Rust",
     about: "Curated list of awesome open-source projects in the Rust Ethereum ecosystem.",
     url: "https://github.com/Vid201/awesome-ethereum-rust",
-  },
-  {
-    title: "MLproofs",
-    about: "Platform and framework for zero-knowledge machine learning (ZKML), standardizing benchmarking processes — coming soon.",
-    url: "https://mlproofs.org",
   },
 ]
 

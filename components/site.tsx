@@ -85,12 +85,12 @@ export default function Site() {
         <MobileActions onSearch={() => setCommandOpen(true)} />
         {displayed !== "about" && <SocialRail />}
         <span className="font-mono text-[10px] text-muted-foreground sm:hidden">
-          © 2026 · no cookies · just a page
+          © 2027 · no cookies · just a page
         </span>
       </div>
       <Nav view={view} onNavigate={navigate} onSearch={() => setCommandOpen(true)} />
       <div className="fixed bottom-5 right-6 z-10 hidden font-mono text-xs text-muted-foreground sm:block">
-        © 2026 · no cookies · just a page
+        © 2027 · no cookies · just a page
       </div>
       <CommandMenu open={commandOpen} onOpenChange={setCommandOpen} onNavigate={navigate} />
     </main>

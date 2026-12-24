@@ -5,7 +5,7 @@ import { useTheme } from "next-themes"
 import { Command } from "cmdk"
 import { ArrowUpRight, Mail, Moon, Sun } from "lucide-react"
 import { VIEWS, type View } from "@/components/nav"
-import { profile, projects } from "@/lib/data"
+import { pastProjects, profile, projects } from "@/lib/data"
 
 interface CommandMenuProps {
   open: boolean
@@ -78,7 +78,7 @@ export default function CommandMenu({ open, onOpenChange, onNavigate }: CommandM
           </Command.Group>
 
           <Command.Group heading="projects" className={groupClass}>
-            {projects.map((project) => (
+            {[...projects, ...pastProjects].map((project) => (
               <Command.Item
                 key={project.title}
                 keywords={["project", project.title]}
