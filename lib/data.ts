@@ -109,6 +109,7 @@ export const work: WorkEntry[] = [
   },
   {
     company: "EBSI",
+    companyUrl: "https://ec.europa.eu/digital-building-blocks/sites/spaces/EBSI/overview",
     title: "Blockchain Architect",
     years: "feb 2022 — dec 2022",
     location: [{ text: "Remote, Belgium" }],
