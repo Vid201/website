@@ -13,6 +13,7 @@ export interface WorkEntry {
   companyUrl?: string
   title: string
   years: string
+  location?: TextSegment[]
   description: TextSegment[]
 }
 
@@ -109,8 +110,12 @@ export const work: WorkEntry[] = [
     companyUrl: "https://blockchain-lab.um.si/",
     title: "Researcher & Project Lead",
     years: "nov 2018 —",
+    location: [
+      { text: "University of Maribor", href: "https://www.um.si/en/home-page/" },
+      { text: " · Maribor, Slovenia" },
+    ],
     description: [
-      { text: "Blockchain research — infrastructure, smart contracts, and decentralized identity. Participated in and managed several internal, national, and EU-funded projects." },
+      { text: "Blockchain research — infrastructure, smart contracts, and decentralized identity. AI/ML research — verifiable inference, decentralized AI, and AI agents. Participated in and managed several internal, national, and EU-funded projects." },
     ],
   },
 ]

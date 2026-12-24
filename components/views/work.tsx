@@ -29,6 +29,11 @@ export default function WorkView() {
                 </p>
                 <span className="shrink-0 font-mono text-[11px] text-muted-foreground">{job.years}</span>
               </div>
+              {job.location && (
+                <p className="mt-0.5 text-[13px] text-muted-foreground">
+                  <Segments segments={job.location} />
+                </p>
+              )}
               <p className="mt-1 text-[15px] leading-relaxed text-muted-foreground">
                 <Segments segments={job.description} />
               </p>
