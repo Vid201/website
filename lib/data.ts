@@ -78,6 +78,7 @@ export const work: WorkEntry[] = [
     companyUrl: "https://lutralabs.io/",
     title: "CEO & Founder",
     years: "oct 2024 —",
+    location: [{ text: "Maribor, Slovenia" }],
     description: [
       { text: "Deep tech R&D studio — blockchain, Web3, cryptography, and machine learning. Currently main focus is " },
       { text: "LutraID", href: "https://id.lutralabs.io" },
@@ -86,8 +87,10 @@ export const work: WorkEntry[] = [
   },
   {
     company: "Ethereum Foundation",
+    companyUrl: "https://ethereum.foundation/",
     title: "Ethereum Protocol Fellow",
     years: "oct 2022 — feb 2023",
+    location: [{ text: "Remote" }],
     description: [
       { text: "Developed an " },
       { text: "ERC-4337 account abstraction bundler in Rust", href: "https://github.com/silius-rs" },
@@ -99,6 +102,7 @@ export const work: WorkEntry[] = [
     companyUrl: "https://www.stanford.edu/",
     title: "Summer Research Intern",
     years: "jun — sep 2021",
+    location: [{ text: "Stanford, California" }],
     description: [
       { text: "Random neighborhood sampling in heterogeneous graphs for graph neural networks, in the " },
       { text: "SNAP laboratory", href: "https://snap.stanford.edu" },
