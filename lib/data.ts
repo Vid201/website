@@ -108,6 +108,15 @@ export const work: WorkEntry[] = [
     ],
   },
   {
+    company: "EBSI",
+    title: "Blockchain Architect",
+    years: "feb 2022 — dec 2022",
+    location: [{ text: "Remote, Belgium" }],
+    description: [
+      { text: "Technical architect for the European Blockchain Services Infrastructure (EBSI). Worked on designing the blockchain network, smart contracts, decentralized identity protocols, and other blockchain-based services." },
+    ],
+  },
+  {
     company: "Stanford University",
     companyUrl: "https://www.stanford.edu/",
     title: "Summer Research Intern",
