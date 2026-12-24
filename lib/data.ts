@@ -96,6 +96,22 @@ export const work: WorkEntry[] = [
     ],
   },
   {
+    company: "Blockchain Lab:UM",
+    companyUrl: "https://blockchain-lab.um.si/",
+    title: "Researcher & Project Lead",
+    years: "nov 2018 —",
+    location: [
+      { text: "University of Maribor", href: "https://www.um.si/en/home-page/" },
+      { text: " · Maribor, Slovenia" },
+    ],
+    description: [
+      { text: "Blockchain research — infrastructure, smart contracts, and decentralized identity. AI/ML research — verifiable inference, decentralized AI, and AI agents. Participated in and managed several internal, national, and EU-funded projects." },
+    ],
+  },
+]
+
+export const pastWork: WorkEntry[] = [
+  {
     company: "Ethereum Foundation",
     companyUrl: "https://ethereum.foundation/",
     title: "Ethereum Protocol Fellow",
@@ -127,19 +143,6 @@ export const work: WorkEntry[] = [
       { text: "Random neighborhood sampling in heterogeneous graphs for graph neural networks, in the " },
       { text: "SNAP laboratory", href: "https://snap.stanford.edu" },
       { text: " run by Prof. Jure Leskovec." },
-    ],
-  },
-  {
-    company: "Blockchain Lab:UM",
-    companyUrl: "https://blockchain-lab.um.si/",
-    title: "Researcher & Project Lead",
-    years: "nov 2018 —",
-    location: [
-      { text: "University of Maribor", href: "https://www.um.si/en/home-page/" },
-      { text: " · Maribor, Slovenia" },
-    ],
-    description: [
-      { text: "Blockchain research — infrastructure, smart contracts, and decentralized identity. AI/ML research — verifiable inference, decentralized AI, and AI agents. Participated in and managed several internal, national, and EU-funded projects." },
     ],
   },
 ]
