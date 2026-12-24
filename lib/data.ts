@@ -102,7 +102,7 @@ export const work: WorkEntry[] = [
     companyUrl: "https://www.stanford.edu/",
     title: "Summer Research Intern",
     years: "jun — sep 2021",
-    location: [{ text: "Stanford, California" }],
+    location: [{ text: "Remote" }],
     description: [
       { text: "Random neighborhood sampling in heterogeneous graphs for graph neural networks, in the " },
       { text: "SNAP laboratory", href: "https://snap.stanford.edu" },
