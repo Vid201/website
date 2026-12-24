@@ -168,7 +168,7 @@ export const education: EducationEntry[] = [
     school: "University of Maribor",
     schoolUrl: "https://www.um.si/en/home-page/",
     degree: "PhD, Computer Science",
-    graduated: "exp. dec 2026",
+    graduated: "exp. feb 2027",
     description: "Verifiable AI and ML inference",
   },
   {
